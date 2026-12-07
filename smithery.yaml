@@ -1,0 +1,11 @@
+# Smithery / MCP Directory manifest for @deemerge/mcp-conversation-fire-detector
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: "npx",
+      args: ["-y", "@deemerge/mcp-conversation-fire-detector"]
+    })
