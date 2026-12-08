@@ -1,13 +1,33 @@
 # `@deemerge/mcp-conversation-fire-detector`
 
-A zero-dependency **Model Context Protocol (MCP)** server that scans Slack, Microsoft Teams, Gmail, Outlook, or WhatsApp threads and surfaces:
+A zero-dependency **Model Context Protocol (MCP)** server (both **remote Streamable HTTP** and local `stdio`) that scans Slack, Microsoft Teams, Gmail, Outlook, or WhatsApp threads and surfaces:
 
 - **Silent task owners** (who was `@mentioned` or asked to act and never replied)
 - **Committed deadlines vs. tentative dates**
 - **Reference IDs & monetary exposure** (`PO-8492`, `MSCU-4921`, `INV-8821`, `SKU-404`, `$14,200`)
 - **Buried operational fires** (unraised purchase orders, unanswered pricing inquiries, churn signals, customs holds, unbilled scope creep)
 
-## Quick Start (Claude Desktop / Cursor / Antigravity)
+## Option 1: Remote Streamable HTTP (Zero Install, Anonymous)
+
+Connect directly to the hosted stateless endpoint (zero storage, nothing persisted):
+
+```json
+{
+  "mcpServers": {
+    "deemerge-fire-detector": {
+      "url": "https://www.deemerge.ai/mcp"
+    }
+  }
+}
+```
+
+Or with Claude Code:
+
+```bash
+claude mcp add --transport http deemerge-fire-detector https://www.deemerge.ai/mcp
+```
+
+## Option 2: Local `stdio`
 
 ```json
 {
@@ -27,12 +47,13 @@ A zero-dependency **Model Context Protocol (MCP)** server that scans Slack, Micr
 
 ---
 
-### Want this running automatically across Slack, Teams, Gmail, Outlook & your ERP/CRM?
+### Want this running automatically across Slack, Teams, Gmail, Outlook, WhatsApp & your commerce, accounting, CRM, or ERP tools?
 
-This open-source MCP server runs on-demand over pasted text. If you want continuous cross-channel case threading, workspace business knowledge, and human-approved AI agent execution across **HubSpot, Salesforce, Odoo, NetSuite, Jira, Linear, Notion, Google/Outlook Calendar, and any custom MCP tool**:
+This open-source server runs on-demand over pasted text. If you want continuous cross-channel decision tracking and human-approved AI execution across **Shopify, WooCommerce, BigCommerce, Xero, QuickBooks, Stripe, Odoo, NetSuite, HubSpot, Salesforce, Jira, Linear, Notion, Calendar, and custom MCP servers** (private direct messages are never read, and nothing executes without your approval):
 
-- Try the zero-login live board sandbox: **https://www.deemerge.ai/demo**
-- Try the free browser-only tool: **https://www.deemerge.ai/tools/fire-check**
-- Founding Pilot cohort (20 teams, free, no credit card): **https://www.deemerge.ai/demo#apply**
+- Live Interactive Sandbox (zero login): **https://www.deemerge.ai/demo**
+- Free Browser-Only Buried Fire Checker: **https://www.deemerge.ai/tools/fire-check**
+- Live Integrations & Workflows: **https://www.deemerge.ai/integrations**
+- Free Founding Pilot (20 teams, no credit card): **https://www.deemerge.ai/demo#apply**
 
 MIT License.
