@@ -45,6 +45,15 @@ claude mcp add --transport http deemerge-fire-detector https://www.deemerge.ai/m
 1. `detect_buried_fires({ threadText })` — Full structured fire report + shareable Markdown + recommended execution targets.
 2. `extract_silent_owners({ threadText })` — Lists asked-but-silent owners, unowned asks, and hard cutoffs.
 
+## Try & Inspect Online on Glama
+
+Browse the server's tool definitions, check its quality score, or test it directly in your browser using the [MCP Inspector](https://glama.ai/mcp/inspector) via our listings on Glama:
+
+- Server listing: [DEEMERGE Conversation Fire Detector on Glama](https://glama.ai/mcp/servers/@DEEMERGE/mcp-conversation-fire-detector)
+- Hosted remote connector: [DEEMERGE Remote MCP Connector on Glama](https://glama.ai/mcp/connectors/ai.deemerge.www/conversation-fire-detector)
+
+[![DEEMERGE Conversation Fire Detector MCP server](https://glama.ai/mcp/connectors/ai.deemerge.www/conversation-fire-detector/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deemerge.www/conversation-fire-detector)
+
 ---
 
 ### Want this running automatically across Slack, Teams, Gmail, Outlook, WhatsApp & your commerce, accounting, CRM, or ERP tools?
