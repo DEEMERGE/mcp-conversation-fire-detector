@@ -1,16 +1,36 @@
 {
   "name": "@deemerge/mcp-conversation-fire-detector",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency Model Context Protocol (MCP) server that detects silent task owners, missed purchase orders, unanswered leads, churn signals, and hard cutoffs in Slack, Teams, Gmail, Outlook, or WhatsApp threads.",
   "type": "module",
   "license": "MIT",
+  "main": "./bin/server.mjs",
   "bin": {
     "mcp-conversation-fire-detector": "./bin/server.mjs"
   },
-  "keywords": ["mcp", "model-context-protocol", "slack", "microsoft-teams", "outlook", "gmail", "ai-agents", "operations", "deemerge"],
-  "homepage": "https://www.deemerge.ai/demo",
+  "files": [
+    "bin",
+    "lib",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "slack",
+    "microsoft-teams",
+    "outlook",
+    "gmail",
+    "whatsapp",
+    "ai-agents",
+    "operations",
+    "deemerge"
+  ],
+  "homepage": "https://www.deemerge.ai/tools/fire-check",
   "repository": {
     "type": "git",
-    "url": "https://github.com/deemerge-ai/mcp-conversation-fire-detector"
+    "url": "https://github.com/DEEMERGE/mcp-conversation-fire-detector"
   }
 }

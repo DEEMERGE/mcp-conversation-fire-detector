@@ -5,7 +5,9 @@
  *   - detect_buried_fires
  *   - extract_silent_owners
  */
+import fs from "node:fs";
 import readline from "node:readline";
+import { fileURLToPath } from "node:url";
 import { analyzeThread } from "../lib/fire-analyzer.mjs";
 
 const PROTOCOL_VERSION = "2024-11-05";
@@ -130,8 +132,11 @@ export function handleJsonRpcMessage(msg) {
   };
 }
 
-// Run stdio transport when invoked directly as a CLI MCP server
-if (import.meta.url === `file://${process.argv[1]}`) {
+// Run stdio transport when invoked directly as a CLI MCP server (handles symlinks like /tmp or npx)
+const isMain =
+  process.argv[1] &&
+  fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url));
+if (isMain) {
   const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
   rl.on("line", (line) => {
     const trimmed = line.trim();
