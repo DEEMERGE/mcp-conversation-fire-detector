@@ -71,6 +71,8 @@ Prefer ChatGPT? Import our stateless OpenAPI 3.1 schema directly into a Custom G
 
 [![DEEMERGE Conversation Fire Detector MCP server](https://glama.ai/mcp/connectors/ai.deemerge.www/conversation-fire-detector/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deemerge.www/conversation-fire-detector)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-deemerge-mcp-conversation-fire-detector-4071b78c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-deemerge-mcp-conversation-fire-detector-4071b78c)
+
 ---
 
 ### Want this running continuously across Slack, Teams, Gmail, Outlook, WhatsApp & your back-office tools?
